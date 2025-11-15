@@ -2,6 +2,7 @@ import BotSubscriptionCards from "@/components/BotSubscriptionCards";
 import CallDashboard from "@/components/CallDashboard";
 import BotConfiguration from "@/components/BotConfiguration";
 import RedialControls from "@/components/RedialControls";
+import AIBotDemo from "@/components/AIBotDemo";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 
 export default function AIBots() {
@@ -15,7 +16,7 @@ export default function AIBots() {
       </div>
 
       <Tabs defaultValue="subscriptions" className="w-full">
-        <TabsList className="grid w-full max-w-3xl grid-cols-4">
+        <TabsList className="grid w-full max-w-4xl grid-cols-5">
           <TabsTrigger value="subscriptions" data-testid="tab-subscriptions">
             Subscriptions
           </TabsTrigger>
@@ -27,6 +28,9 @@ export default function AIBots() {
           </TabsTrigger>
           <TabsTrigger value="configuration" data-testid="tab-configuration">
             Configuration
+          </TabsTrigger>
+          <TabsTrigger value="demo" data-testid="tab-bot-demo">
+            How to Use
           </TabsTrigger>
         </TabsList>
         <TabsContent value="subscriptions" className="mt-8">
@@ -40,6 +44,9 @@ export default function AIBots() {
         </TabsContent>
         <TabsContent value="configuration" className="mt-8">
           <BotConfiguration />
+        </TabsContent>
+        <TabsContent value="demo" className="mt-8">
+          <AIBotDemo />
         </TabsContent>
       </Tabs>
     </div>
