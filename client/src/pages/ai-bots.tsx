@@ -3,6 +3,7 @@ import CallDashboard from "@/components/CallDashboard";
 import BotConfiguration from "@/components/BotConfiguration";
 import RedialControls from "@/components/RedialControls";
 import AIBotDemo from "@/components/AIBotDemo";
+import ContactForm from "@/components/ContactForm";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 
 export default function AIBots() {
@@ -16,7 +17,7 @@ export default function AIBots() {
       </div>
 
       <Tabs defaultValue="subscriptions" className="w-full">
-        <TabsList className="grid w-full max-w-4xl grid-cols-5">
+        <TabsList className="grid w-full max-w-4xl grid-cols-6">
           <TabsTrigger value="subscriptions" data-testid="tab-subscriptions">
             Subscriptions
           </TabsTrigger>
@@ -31,6 +32,9 @@ export default function AIBots() {
           </TabsTrigger>
           <TabsTrigger value="demo" data-testid="tab-bot-demo">
             How to Use
+          </TabsTrigger>
+          <TabsTrigger value="contact" data-testid="tab-contact">
+            Custom Bot
           </TabsTrigger>
         </TabsList>
         <TabsContent value="subscriptions" className="mt-8">
@@ -47,6 +51,19 @@ export default function AIBots() {
         </TabsContent>
         <TabsContent value="demo" className="mt-8">
           <AIBotDemo />
+        </TabsContent>
+        <TabsContent value="contact" className="mt-8">
+          <div className="max-w-4xl mx-auto">
+            <div className="mb-8">
+              <h2 className="text-2xl font-bold text-foreground mb-2">
+                Request Custom AI Bot Development
+              </h2>
+              <p className="text-muted-foreground">
+                Need something beyond our standard scripts? Our team specializes in creating fully customized inbound and outbound AI voice bots tailored to your exact business needs, industry, and workflow.
+              </p>
+            </div>
+            <ContactForm />
+          </div>
         </TabsContent>
       </Tabs>
     </div>

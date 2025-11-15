@@ -1,6 +1,7 @@
 import Hero from "@/components/Hero";
 import PricingSection from "@/components/PricingSection";
 import TestimonialsSection from "@/components/TestimonialsSection";
+import ContactForm from "@/components/ContactForm";
 import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
 import { Building2 } from "lucide-react";
@@ -36,6 +37,21 @@ export default function LandingPage() {
         <Hero />
         <PricingSection />
         <TestimonialsSection />
+        
+        {/* Contact Section */}
+        <section className="py-20 bg-muted/30">
+          <div className="max-w-4xl mx-auto px-6">
+            <div className="text-center mb-12">
+              <h2 className="text-3xl font-bold text-foreground mb-4">
+                Need a Custom AI Voice Bot?
+              </h2>
+              <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+                Our team can build tailored inbound or outbound AI voice bots designed specifically for your unique business requirements and workflows.
+              </p>
+            </div>
+            <ContactForm />
+          </div>
+        </section>
       </main>
 
       <Footer />
