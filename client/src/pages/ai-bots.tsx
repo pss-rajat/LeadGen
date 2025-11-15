@@ -1,6 +1,7 @@
-import { useState } from "react";
 import BotSubscriptionCards from "@/components/BotSubscriptionCards";
 import CallDashboard from "@/components/CallDashboard";
+import BotConfiguration from "@/components/BotConfiguration";
+import RedialControls from "@/components/RedialControls";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 
 export default function AIBots() {
@@ -14,12 +15,18 @@ export default function AIBots() {
       </div>
 
       <Tabs defaultValue="subscriptions" className="w-full">
-        <TabsList className="grid w-full max-w-md grid-cols-2">
+        <TabsList className="grid w-full max-w-3xl grid-cols-4">
           <TabsTrigger value="subscriptions" data-testid="tab-subscriptions">
             Subscriptions
           </TabsTrigger>
           <TabsTrigger value="dashboard" data-testid="tab-dashboard">
             Call Dashboard
+          </TabsTrigger>
+          <TabsTrigger value="redial" data-testid="tab-redial">
+            Redial Queue
+          </TabsTrigger>
+          <TabsTrigger value="configuration" data-testid="tab-configuration">
+            Configuration
           </TabsTrigger>
         </TabsList>
         <TabsContent value="subscriptions" className="mt-8">
@@ -27,6 +34,12 @@ export default function AIBots() {
         </TabsContent>
         <TabsContent value="dashboard" className="mt-8">
           <CallDashboard />
+        </TabsContent>
+        <TabsContent value="redial" className="mt-8">
+          <RedialControls />
+        </TabsContent>
+        <TabsContent value="configuration" className="mt-8">
+          <BotConfiguration />
         </TabsContent>
       </Tabs>
     </div>
