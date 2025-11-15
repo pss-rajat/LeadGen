@@ -11,6 +11,7 @@ import Dashboard from "@/pages/dashboard";
 import LeadSearch from "@/pages/lead-search";
 import AIBots from "@/pages/ai-bots";
 import Billing from "@/pages/billing";
+import Integrations from "@/pages/integrations";
 import Admin from "@/pages/admin";
 import NotFound from "@/pages/not-found";
 
@@ -59,6 +60,11 @@ function Router() {
       <Route path="/billing">
         <AuthenticatedLayout>
           <Billing />
+        </AuthenticatedLayout>
+      </Route>
+      <Route path="/integrations">
+        <AuthenticatedLayout>
+          <Integrations />
         </AuthenticatedLayout>
       </Route>
       <Route path="/admin">

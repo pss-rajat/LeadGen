@@ -12,7 +12,7 @@ export default function LeadSearch() {
       <div>
         <h1 className="text-3xl font-bold text-foreground">Search Leads</h1>
         <p className="text-muted-foreground mt-1">
-          Find verified B2B leads with advanced filtering options
+          Find verified B2B leads and export or push them directly to your CRM
         </p>
       </div>
 

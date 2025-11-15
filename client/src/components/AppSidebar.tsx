@@ -1,4 +1,4 @@
-import { Home, Search, Bot, CreditCard, Settings, Building2, Users } from "lucide-react";
+import { Home, Search, Bot, CreditCard, Settings, Building2, Users, Link2 } from "lucide-react";
 import {
   Sidebar,
   SidebarContent,
@@ -18,6 +18,7 @@ const mainItems = [
   { title: "Search Leads", url: "/leads", icon: Search },
   { title: "AI Voice Bots", url: "/bots", icon: Bot },
   { title: "Billing", url: "/billing", icon: CreditCard },
+  { title: "Integrations", url: "/integrations", icon: Link2 },
 ];
 
 const adminItems = [

@@ -4,6 +4,7 @@ import BotConfiguration from "@/components/BotConfiguration";
 import RedialControls from "@/components/RedialControls";
 import AIBotDemo from "@/components/AIBotDemo";
 import ContactForm from "@/components/ContactForm";
+import ImportFromCRM from "@/components/ImportFromCRM";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 
 export default function AIBots() {
@@ -17,7 +18,7 @@ export default function AIBots() {
       </div>
 
       <Tabs defaultValue="subscriptions" className="w-full">
-        <TabsList className="grid w-full max-w-4xl grid-cols-6">
+        <TabsList className="grid w-full max-w-5xl grid-cols-7">
           <TabsTrigger value="subscriptions" data-testid="tab-subscriptions">
             Subscriptions
           </TabsTrigger>
@@ -26,6 +27,9 @@ export default function AIBots() {
           </TabsTrigger>
           <TabsTrigger value="redial" data-testid="tab-redial">
             Redial Queue
+          </TabsTrigger>
+          <TabsTrigger value="import" data-testid="tab-import">
+            Import Contacts
           </TabsTrigger>
           <TabsTrigger value="configuration" data-testid="tab-configuration">
             Configuration
@@ -45,6 +49,9 @@ export default function AIBots() {
         </TabsContent>
         <TabsContent value="redial" className="mt-8">
           <RedialControls />
+        </TabsContent>
+        <TabsContent value="import" className="mt-8">
+          <ImportFromCRM />
         </TabsContent>
         <TabsContent value="configuration" className="mt-8">
           <BotConfiguration />
