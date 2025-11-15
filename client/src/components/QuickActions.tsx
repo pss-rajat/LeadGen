@@ -11,13 +11,13 @@ export default function QuickActions() {
       </CardHeader>
       <CardContent>
         <div className="flex flex-wrap gap-4">
-          <Link href="/lead-search" className="flex-1 min-w-[200px]">
+          <Link href="/leads" className="flex-1 min-w-[200px]">
             <Button className="w-full" data-testid="button-search-leads">
               <Search className="mr-2 h-4 w-4" />
               Search Leads
             </Button>
           </Link>
-          <Link href="/ai-bots" className="flex-1 min-w-[200px]">
+          <Link href="/bots" className="flex-1 min-w-[200px]">
             <Button variant="outline" className="w-full" data-testid="button-manage-bots">
               <Bot className="mr-2 h-4 w-4" />
               Manage AI Bots
