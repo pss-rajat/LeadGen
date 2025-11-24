@@ -66,16 +66,14 @@ app.use((req, res, next) => {
     serveStatic(app);
   }
 
-  // ALWAYS serve the app on the port specified in the environment variable PORT
-  // Other ports are firewalled. Default to 5000 if not specified.
-  // this serves both the API and the client.
-  // It is the only port that is not firewalled.
-  const port = parseInt(process.env.PORT || '5000', 10);
-  server.listen({
-    port,
-    host: "0.0.0.0",
-    reusePort: true,
-  }, () => {
-    log(`serving on port ${port}`);
+  // FIXED: Windows + Node.js 22+ compatible server.listen
+  const port = Number(process.env.PORT || 5000);
+  const host = process.env.HOST || "localhost";  // Safe default for Windows dev
+
+  server.listen(port, host, () => {
+    log(`Server running at http://${host}:${port}`);
+    if (host === "0.0.0.0") {
+      log(`→ Also accessible at http://localhost:${port}`);
+    }
   });
 })();
